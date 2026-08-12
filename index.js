@@ -283,11 +283,11 @@
  * call back Function
  */
 
-// // let i = 1;
-// // setInterval(function(){
-// //     console.log("Message logged eaach 1 second" + i);
-// //     i = i + 1;
-// // }, 1000);
+// let i = 1;
+// setInterval(function(){
+//     console.log("Message logged eaach 1 second" + i);
+//     i = i + 1;
+// }, 1000);
 
 // setTimeout(function(){
 //     console.log("Message logged eaach 1 second");
@@ -298,9 +298,99 @@
  * Challange 
  * 
  */
-clearInterval();
-let i = 1;  
-const myInsterval = setInsterval( function(){
-    console,log("here is massage number " + i);
-    i = i+1;
-},1000);
+
+// let i = 1;  
+// const myInterval = setInterval(function(){
+//     console.log("here is message number " + i);
+//     i = i+1;
+// },2000);
+
+// setTimeout(function(){
+//     clearInterval(myInterval);
+// }, 10000);
+
+
+/** Operators
+ * 
+ */
+// let city;
+// const defaultcity = "New York";
+
+// let myCity = city || defaultcity;
+// console.log(myCity);
+
+// console.log("___");
+
+// let myothercity = city || console.log("Fill in city Please") || defaultcity;
+// console.log(myothercity);
+
+
+// //AND returns value of the first "falsy" operand
+// console.log(true && false);
+// console.log("abc" && 10 && false && "abcd");//fasle
+// console.log("abc" && 10 && NaN);//NaN
+
+
+// //All oeprand truthy
+// console.log("abc " && true && 10 && 123 && "hello world ")//hello world
+
+// console.log("___");
+
+// //Not operator
+
+// console.log(!"abc");//false
+// console.log(!"");//true
+// console.log(!0);//true
+
+// let myvariable;
+// myvariable = undefined;
+// console.log(!myvariable);//true
+
+// // console.log(!!myvariable);//false 
+
+// let a, b;
+// b = 3;
+// a = b = 5;
+
+// console.log(a,b);
+
+// let variable1 = 10;
+// let variable2 = "2";
+
+// console.log(+variable1 <= +variable2);
+
+// variable1 = "23";
+// variable2 = 200;
+// console.log(+variable1 <= +variable2);
+
+
+// let myNumber1 = 10;
+// let myNumber2 = 3;
+
+// // myNumber1 % myNumber2  
+// console.log(myNumber1 % myNumber2);
+
+// const b = 2;
+// let d = 10;
+// function myFn1(a) {
+//     let b;
+//     let d = 15;
+//     myFn2(b);
+// }
+// function myFn2(a) {
+//     let c = 5;
+//     console.log(a, b, c, d);
+// }
+
+// myFn1();
+
+"use strict";
+
+    
+
+function myFunction(){
+    let a = 2;
+    return a;
+}
+
+myFunction(); 
